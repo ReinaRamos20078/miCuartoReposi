@@ -37,5 +37,5 @@ def get_warriors_got():
 
 @app.get("/cursosPlatzi")
 def get_cursos():
-    rows = ["Docker", "Bash", "Linux", "Python"]
+    rows = ["Docker", "Bash", "Linux", "Python", "Azure"]
     return rows
